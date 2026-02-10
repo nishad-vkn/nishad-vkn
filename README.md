@@ -1,16 +1,40 @@
-## Hi there 👋
+## Hi 👋
 
-<!--
-**nishad-vkn/nishad-vkn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Nishad — a systems-focused telecom engineer building carrier-grade, multi-tenant communication platforms.
 
-Here are some ideas to get you started:
+10+ years working across enterprise and telecom voice environments. Strong background in SBC architecture, SIP protocol engineering, and large-scale voice infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Engineering Focus
+
+- Multi-tenant SBC design (Ribbon Core & Edge)
+- SIP / SDP / RTP protocol handling
+- Microsoft Teams Direct Routing integration
+- Carrier interconnect & routing architecture
+- High-availability and resilient voice systems
+- L3 troubleshooting at signaling and media layers
+
+---
+
+### 🛠 Tech Stack
+
+- Ribbon SBC (Core / Edge)
+- Cisco Collaboration (CUCM, CUC, Gateways)
+- Microsoft Teams Voice
+- SIP / VoIP protocols
+- Rust (systems programming)
+- Linux
+
+---
+
+### 🚀 Currently Exploring
+
+- Rust-based telecom infrastructure
+- Building next-generation SBC concepts
+- High-performance multi-tenant systems
+- Infrastructure automation for voice platforms
+
+---
+
+Building stable, scalable, protocol-aware communication systems.
