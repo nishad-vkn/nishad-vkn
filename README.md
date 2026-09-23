@@ -1,6 +1,6 @@
 ## Hi 👋
 
-I'm Nishad — a systems-focused telecom engineer building carrier-grade, multi-tenant communication platforms.
+I'm Nishad - a systems-focused telecom engineer building carrier-grade, multi-tenant communication platforms.
 
 10+ years working across enterprise and telecom voice environments. Strong background in SBC architecture, SIP protocol engineering, and large-scale voice infrastructure.
 
